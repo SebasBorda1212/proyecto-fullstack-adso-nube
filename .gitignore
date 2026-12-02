@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv_ci/
+.venv/
+
+# Maven / Java
+selenium-tests/target/
+*.class
+*.log
+
+# Reportes locales / CI
+reportes_ci/
+
+# IDE
+.vscode/
+.idea/
